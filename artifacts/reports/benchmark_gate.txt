@@ -1,0 +1,1 @@
+Benchmark gate passed: p95=3.18 ms, throughput=147.10 FPS

@@ -1,0 +1,580 @@
+{
+  "config": {
+    "duration_s": 1800,
+    "step_s": 1.0,
+    "ns_arrival_rate_veh_s": 0.28,
+    "ew_arrival_rate_veh_s": 0.34,
+    "service_rate_veh_s": 0.55,
+    "fixed_phase_s": 30.0,
+    "min_green_s": 8.0,
+    "max_green_s": 40.0,
+    "switch_lost_time_s": 4.0
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 275091.65000000095,
+      "mean_queue": 152.82869444444523,
+      "max_queue": 285.04999999999984,
+      "throughput": 852.2499999999793,
+      "switches": 60
+    },
+    {
+      "seed": 1,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 248171.05000000104,
+      "mean_queue": 137.87280555555654,
+      "max_queue": 269.5000000000007,
+      "throughput": 846.8999999999799,
+      "switches": 60
+    },
+    {
+      "seed": 2,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 308626.1000000006,
+      "mean_queue": 171.45894444444497,
+      "max_queue": 342.0499999999985,
+      "throughput": 850.4999999999794,
+      "switches": 60
+    },
+    {
+      "seed": 3,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 236919.1000000008,
+      "mean_queue": 131.62172222222304,
+      "max_queue": 269.65000000000066,
+      "throughput": 852.0999999999793,
+      "switches": 60
+    },
+    {
+      "seed": 4,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 294752.600000001,
+      "mean_queue": 163.75144444444544,
+      "max_queue": 287.9000000000001,
+      "throughput": 857.1999999999789,
+      "switches": 60
+    },
+    {
+      "seed": 5,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 224094.50000000003,
+      "mean_queue": 124.49694444444408,
+      "max_queue": 235.49999999999727,
+      "throughput": 848.0999999999796,
+      "switches": 60
+    },
+    {
+      "seed": 6,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 251547.60000000082,
+      "mean_queue": 139.74866666666773,
+      "max_queue": 263.25000000000125,
+      "throughput": 855.449999999979,
+      "switches": 60
+    },
+    {
+      "seed": 7,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 258872.45,
+      "mean_queue": 143.818027777778,
+      "max_queue": 262.6999999999992,
+      "throughput": 849.6999999999795,
+      "switches": 60
+    },
+    {
+      "seed": 8,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 206280.35000000003,
+      "mean_queue": 114.60019444444461,
+      "max_queue": 266.09999999999906,
+      "throughput": 832.2999999999809,
+      "switches": 60
+    },
+    {
+      "seed": 9,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 237328.14999999997,
+      "mean_queue": 131.84897222222222,
+      "max_queue": 258.1499999999984,
+      "throughput": 856.699999999979,
+      "switches": 60
+    },
+    {
+      "seed": 10,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 283560.40000000066,
+      "mean_queue": 157.53355555555672,
+      "max_queue": 298.4000000000013,
+      "throughput": 852.6999999999792,
+      "switches": 60
+    },
+    {
+      "seed": 11,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 191256.2000000001,
+      "mean_queue": 106.25344444444502,
+      "max_queue": 213.400000000001,
+      "throughput": 848.1999999999796,
+      "switches": 60
+    },
+    {
+      "seed": 12,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 278228.4,
+      "mean_queue": 154.57133333333346,
+      "max_queue": 304.8499999999982,
+      "throughput": 852.6999999999792,
+      "switches": 60
+    },
+    {
+      "seed": 13,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 240492.00000000003,
+      "mean_queue": 133.60666666666657,
+      "max_queue": 286.5499999999979,
+      "throughput": 832.9999999999809,
+      "switches": 60
+    },
+    {
+      "seed": 14,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 271451.85000000097,
+      "mean_queue": 150.806583333334,
+      "max_queue": 286.59999999999974,
+      "throughput": 853.6999999999792,
+      "switches": 60
+    },
+    {
+      "seed": 15,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 218495.15000000002,
+      "mean_queue": 121.38619444444491,
+      "max_queue": 253.14999999999998,
+      "throughput": 846.6499999999797,
+      "switches": 60
+    },
+    {
+      "seed": 16,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 268388.6500000009,
+      "mean_queue": 149.10480555555625,
+      "max_queue": 288.34999999999997,
+      "throughput": 851.9499999999794,
+      "switches": 60
+    },
+    {
+      "seed": 17,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 215133.30000000048,
+      "mean_queue": 119.51850000000081,
+      "max_queue": 222.1000000000012,
+      "throughput": 840.0999999999804,
+      "switches": 60
+    },
+    {
+      "seed": 18,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 301366.2000000001,
+      "mean_queue": 167.42566666666676,
+      "max_queue": 293.8999999999983,
+      "throughput": 848.6999999999796,
+      "switches": 60
+    },
+    {
+      "seed": 19,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 245434.8,
+      "mean_queue": 136.35266666666664,
+      "max_queue": 267.1999999999984,
+      "throughput": 848.7999999999796,
+      "switches": 60
+    },
+    {
+      "seed": 20,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 260646.50000000006,
+      "mean_queue": 144.80361111111108,
+      "max_queue": 251.39999999999827,
+      "throughput": 844.79999999998,
+      "switches": 60
+    },
+    {
+      "seed": 21,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 287550.8500000007,
+      "mean_queue": 159.75047222222284,
+      "max_queue": 318.8999999999986,
+      "throughput": 849.6999999999795,
+      "switches": 60
+    },
+    {
+      "seed": 22,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 213839.70000000042,
+      "mean_queue": 118.79983333333385,
+      "max_queue": 259.65000000000026,
+      "throughput": 845.4999999999799,
+      "switches": 60
+    },
+    {
+      "seed": 23,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 202798.95000000056,
+      "mean_queue": 112.66608333333392,
+      "max_queue": 194.74999999999966,
+      "throughput": 850.3499999999794,
+      "switches": 60
+    },
+    {
+      "seed": 24,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 245127.3000000009,
+      "mean_queue": 136.18183333333394,
+      "max_queue": 238.1499999999993,
+      "throughput": 835.4999999999807,
+      "switches": 60
+    },
+    {
+      "seed": 25,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 265555.1499999999,
+      "mean_queue": 147.53063888888894,
+      "max_queue": 266.5999999999983,
+      "throughput": 851.7999999999794,
+      "switches": 60
+    },
+    {
+      "seed": 26,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 264056.2500000007,
+      "mean_queue": 146.6979166666673,
+      "max_queue": 289.79999999999984,
+      "throughput": 849.4999999999795,
+      "switches": 60
+    },
+    {
+      "seed": 27,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 245406.14999999997,
+      "mean_queue": 136.33675000000025,
+      "max_queue": 278.8499999999988,
+      "throughput": 856.699999999979,
+      "switches": 60
+    },
+    {
+      "seed": 28,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 322487.1000000002,
+      "mean_queue": 179.15950000000018,
+      "max_queue": 311.5999999999983,
+      "throughput": 857.8499999999789,
+      "switches": 60
+    },
+    {
+      "seed": 29,
+      "controller": "fixed",
+      "total_delay_vehicle_s": 234219.09999999998,
+      "mean_queue": 130.12172222222202,
+      "max_queue": 276.64999999999793,
+      "throughput": 844.39999999998,
+      "switches": 60
+    },
+    {
+      "seed": 0,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 277998.2000000029,
+      "mean_queue": 154.44344444444596,
+      "max_queue": 274.7500000000026,
+      "throughput": 862.5499999999785,
+      "switches": 57
+    },
+    {
+      "seed": 1,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 248386.30000000287,
+      "mean_queue": 137.99238888889036,
+      "max_queue": 260.80000000000325,
+      "throughput": 855.5999999999791,
+      "switches": 60
+    },
+    {
+      "seed": 2,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 318851.800000001,
+      "mean_queue": 177.13988888888957,
+      "max_queue": 334.8499999999976,
+      "throughput": 857.6999999999789,
+      "switches": 59
+    },
+    {
+      "seed": 3,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 254143.15000000075,
+      "mean_queue": 141.19063888889008,
+      "max_queue": 269.15000000000236,
+      "throughput": 852.3999999999794,
+      "switches": 61
+    },
+    {
+      "seed": 4,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 294888.2000000015,
+      "mean_queue": 163.82677777777926,
+      "max_queue": 274.3500000000017,
+      "throughput": 871.0999999999779,
+      "switches": 54
+    },
+    {
+      "seed": 5,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 229897.400000002,
+      "mean_queue": 127.72077777777903,
+      "max_queue": 230.20000000000337,
+      "throughput": 853.3999999999793,
+      "switches": 61
+    },
+    {
+      "seed": 6,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 263356.5000000038,
+      "mean_queue": 146.30916666666835,
+      "max_queue": 258.1500000000038,
+      "throughput": 860.5499999999787,
+      "switches": 58
+    },
+    {
+      "seed": 7,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 264258.1500000012,
+      "mean_queue": 146.81008333333452,
+      "max_queue": 257.25000000000296,
+      "throughput": 857.349999999979,
+      "switches": 59
+    },
+    {
+      "seed": 8,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 210425.30000000042,
+      "mean_queue": 116.90294444444521,
+      "max_queue": 261.00000000000256,
+      "throughput": 837.3999999999805,
+      "switches": 65
+    },
+    {
+      "seed": 9,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 250180.20000000275,
+      "mean_queue": 138.98900000000137,
+      "max_queue": 256.200000000003,
+      "throughput": 857.7999999999789,
+      "switches": 60
+    },
+    {
+      "seed": 10,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 289031.250000002,
+      "mean_queue": 160.57291666666814,
+      "max_queue": 287.15000000000214,
+      "throughput": 863.9499999999784,
+      "switches": 57
+    },
+    {
+      "seed": 11,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 212828.8000000013,
+      "mean_queue": 118.2382222222233,
+      "max_queue": 216.80000000000314,
+      "throughput": 844.79999999998,
+      "switches": 64
+    },
+    {
+      "seed": 12,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 284903.5000000022,
+      "mean_queue": 158.27972222222365,
+      "max_queue": 296.8000000000009,
+      "throughput": 860.7499999999786,
+      "switches": 57
+    },
+    {
+      "seed": 13,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 233193.75000000081,
+      "mean_queue": 129.55208333333434,
+      "max_queue": 271.7500000000022,
+      "throughput": 847.7999999999797,
+      "switches": 64
+    },
+    {
+      "seed": 14,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 270864.70000000263,
+      "mean_queue": 150.48038888889036,
+      "max_queue": 274.15000000000236,
+      "throughput": 865.9499999999782,
+      "switches": 56
+    },
+    {
+      "seed": 15,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 230363.05000000153,
+      "mean_queue": 127.97947222222335,
+      "max_queue": 252.8000000000032,
+      "throughput": 846.3499999999799,
+      "switches": 64
+    },
+    {
+      "seed": 16,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 278949.0000000011,
+      "mean_queue": 154.9716666666679,
+      "max_queue": 283.9000000000009,
+      "throughput": 855.849999999979,
+      "switches": 60
+    },
+    {
+      "seed": 17,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 211168.60000000228,
+      "mean_queue": 117.31588888889011,
+      "max_queue": 210.25000000000335,
+      "throughput": 850.7499999999795,
+      "switches": 62
+    },
+    {
+      "seed": 18,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 304095.5500000008,
+      "mean_queue": 168.94197222222348,
+      "max_queue": 282.95000000000095,
+      "throughput": 859.6499999999787,
+      "switches": 58
+    },
+    {
+      "seed": 19,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 261325.600000003,
+      "mean_queue": 145.18088888889037,
+      "max_queue": 266.8000000000029,
+      "throughput": 849.1999999999796,
+      "switches": 62
+    },
+    {
+      "seed": 20,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 268209.7000000022,
+      "mean_queue": 149.00538888889028,
+      "max_queue": 244.7500000000034,
+      "throughput": 849.9499999999795,
+      "switches": 60
+    },
+    {
+      "seed": 21,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 293127.4000000008,
+      "mean_queue": 162.84855555555626,
+      "max_queue": 311.4999999999987,
+      "throughput": 857.0999999999789,
+      "switches": 60
+    },
+    {
+      "seed": 22,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 241329.20000000083,
+      "mean_queue": 134.0717777777788,
+      "max_queue": 265.65000000000236,
+      "throughput": 840.3999999999803,
+      "switches": 66
+    },
+    {
+      "seed": 23,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 219347.3000000016,
+      "mean_queue": 121.85961111111227,
+      "max_queue": 198.10000000000326,
+      "throughput": 846.9999999999798,
+      "switches": 63
+    },
+    {
+      "seed": 24,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 224740.15000000224,
+      "mean_queue": 124.85563888889016,
+      "max_queue": 216.30000000000342,
+      "throughput": 856.699999999979,
+      "switches": 60
+    },
+    {
+      "seed": 25,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 268940.6000000031,
+      "mean_queue": 149.41144444444598,
+      "max_queue": 257.40000000000316,
+      "throughput": 860.2499999999786,
+      "switches": 57
+    },
+    {
+      "seed": 26,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 267942.5000000026,
+      "mean_queue": 148.8569444444459,
+      "max_queue": 279.8500000000025,
+      "throughput": 860.1999999999787,
+      "switches": 57
+    },
+    {
+      "seed": 27,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 255861.55000000127,
+      "mean_queue": 142.14530555555683,
+      "max_queue": 274.35000000000144,
+      "throughput": 861.1999999999787,
+      "switches": 59
+    },
+    {
+      "seed": 28,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 315505.3000000022,
+      "mean_queue": 175.28072222222377,
+      "max_queue": 295.0500000000008,
+      "throughput": 873.2999999999777,
+      "switches": 53
+    },
+    {
+      "seed": 29,
+      "controller": "max_pressure",
+      "total_delay_vehicle_s": 236709.35000000082,
+      "mean_queue": 131.5051944444455,
+      "max_queue": 268.65000000000276,
+      "throughput": 852.3999999999794,
+      "switches": 61
+    }
+  ],
+  "aggregate": {
+    "fixed": {
+      "total_delay_mean": 253239.25166666706,
+      "total_delay_std": 32109.328939703602,
+      "total_delay_ci95": [
+        241866.96637500028,
+        265029.22745833383
+      ],
+      "mean_queue_mean": 140.68847314814857,
+      "throughput_mean": 848.793333333313,
+      "switches_mean": 60
+    },
+    "max_pressure": {
+      "total_delay_mean": 259360.73500000182,
+      "total_delay_std": 29964.87385358946,
+      "total_delay_ci95": [
+        248748.73345833507,
+        270169.40966666845
+      ],
+      "mean_queue_mean": 144.08929722222348,
+      "throughput_mean": 855.6466666666457,
+      "switches_mean": 59.8
+    }
+  },
+  "relative_delay_change": 0.024172727146549656
+}

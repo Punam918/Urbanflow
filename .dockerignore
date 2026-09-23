@@ -1,0 +1,14 @@
+.git
+.github
+.venv
+__pycache__
+.pytest_cache
+.mypy_cache
+.ruff_cache
+artifacts
+node_modules
+web/dist
+*.pt
+*.onnx
+*.engine
+*.mp4

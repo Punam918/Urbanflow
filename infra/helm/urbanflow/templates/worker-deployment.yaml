@@ -1,0 +1,45 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ include "urbanflow.name" . }}-worker
+  labels:
+    {{- include "urbanflow.labels" . | nindent 4 }}
+    app.kubernetes.io/component: worker
+spec:
+  replicas: {{ .Values.worker.replicas }}
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: {{ include "urbanflow.name" . }}
+      app.kubernetes.io/component: worker
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: {{ include "urbanflow.name" . }}
+        app.kubernetes.io/component: worker
+    spec:
+      terminationGracePeriodSeconds: 30
+      containers:
+        - name: worker
+          image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
+          imagePullPolicy: {{ .Values.image.pullPolicy }}
+          args: ["run", "--config", {{ .Values.worker.configPath | quote }}, "--event-bus", "kafka"]
+          envFrom:
+            - configMapRef: { name: {{ include "urbanflow.name" . }}-config }
+          env:
+            - name: URBANFLOW_DATABASE_URL
+              valueFrom:
+                secretKeyRef:
+                  name: {{ .Values.config.databaseUrlSecret }}
+                  key: {{ .Values.config.databaseUrlKey }}
+          volumeMounts:
+            - name: artifacts
+              mountPath: /app/artifacts
+          resources: {{- toYaml .Values.worker.resources | nindent 12 }}
+      volumes:
+        - name: artifacts
+          {{- if .Values.persistence.enabled }}
+          persistentVolumeClaim:
+            claimName: {{ include "urbanflow.name" . }}-artifacts
+          {{- else }}
+          emptyDir: {}
+          {{- end }}

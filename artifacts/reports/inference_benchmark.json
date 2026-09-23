@@ -1,0 +1,23 @@
+{
+  "backend": "synthetic",
+  "model": "yolo11n.pt",
+  "input": "synthetic://intersection",
+  "device": "cpu",
+  "image_size": 640,
+  "warmup_frames": 20,
+  "measured_frames": 200,
+  "mean_detections_per_frame": 10.485,
+  "mean_latency_ms": 0.1031515549902906,
+  "p50_latency_ms": 0.09256600014850846,
+  "p95_latency_ms": 0.145523400010461,
+  "p99_latency_ms": 0.24062056993443498,
+  "inference_only_fps": 9694.473341619789,
+  "wall_clock_fps": 1037.6863935097765,
+  "rss_delta_mb": 6.8671875,
+  "gpu_memory_mb": null,
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.12.13-x86_64-with-glibc2.41",
+    "cpu_count_logical": 5
+  }
+}

@@ -1,0 +1,8 @@
+UrbanFlow AI
+Copyright 2026 UrbanFlow AI contributors
+
+This repository's original source code is licensed under Apache-2.0.
+Optional runtime integrations are not vendored and retain their own licenses.
+In particular, review the current licenses for Ultralytics, BoxMOT, NVIDIA
+DeepStream, model weights, datasets, map tiles, and SUMO-related packages before
+redistribution or commercial deployment.

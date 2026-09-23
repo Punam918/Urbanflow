@@ -1,0 +1,28 @@
+name: benchmark-gate
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "src/urbanflow/vision/**"
+      - "src/urbanflow/analytics/**"
+      - "scripts/benchmark_pipeline.py"
+
+permissions:
+  contents: read
+
+jobs:
+  cpu-benchmark:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+          enable-cache: true
+      - run: uv sync --extra dev
+      - run: uv run python scripts/benchmark_pipeline.py --frames 300 --output artifacts/reports/ci_pipeline_benchmark.json
+      - run: uv run python scripts/check_benchmark_gate.py --report artifacts/reports/ci_pipeline_benchmark.json --max-p95-ms 100 --min-fps 10
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cpu-benchmark
+          path: artifacts/reports/ci_pipeline_benchmark.json

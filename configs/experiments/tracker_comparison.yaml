@@ -1,0 +1,25 @@
+name: tracker-comparison-v1
+objective: Compare association quality under one frozen detector output cache.
+dataset:
+  format: MOTChallenge
+  root: data/benchmarks/traffic-mot
+  split: validation
+  domain_slices: [day, night, rain, low_resolution]
+detector:
+  name: yolo11s
+  weights: artifacts/models/yolo11s-traffic.pt
+  image_size: 960
+  confidence: 0.20
+  cache_detections: true
+trackers:
+  - name: bytetrack
+    reid: false
+  - name: botsort
+    reid: true
+    reid_weights: artifacts/models/osnet_x0_25_msmt17.pt
+  - name: deepocsort
+    reid: true
+    reid_weights: artifacts/models/osnet_x0_25_msmt17.pt
+metrics: [HOTA, IDF1, MOTA, AssA, DetA, ID_switches, FPS, p95_latency_ms]
+seeds: [11, 23, 37]
+selection_rule: Highest validation HOTA subject to sustained real-time throughput on declared hardware.

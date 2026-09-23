@@ -1,0 +1,100 @@
+{
+  "config": "configs/cameras/synthetic_intersection.yaml",
+  "camera_id": "demo-intersection-01",
+  "frames": 300,
+  "elapsed_s": 2.03944730000012,
+  "sustained_fps": 147.09867717591052,
+  "throughput_fps": 147.09867717591052,
+  "latency_ms": {
+    "count": 300,
+    "mean": 1.7920544766487485,
+    "p50": 1.4220144998944306,
+    "p95": 3.1750795998277686,
+    "p99": 12.663514640230423,
+    "max": 25.493568999991112
+  },
+  "rss_before_mb": 156.8046875,
+  "rss_after_mb": 175.03515625,
+  "rss_delta_mb": 18.23046875,
+  "cpu_user_s": 1.9400000000000002,
+  "cpu_system_s": 0.35,
+  "latest_metric": {
+    "metric_id": "9526e930-93a9-4ff3-bbae-bd29e0009697",
+    "camera_id": "demo-intersection-01",
+    "observed_at": "2026-08-04T06:41:22.653619Z",
+    "interval_s": 1.0,
+    "lane_metrics": [
+      {
+        "lane_id": "northbound_1",
+        "active_tracks": 5,
+        "interval_count": 0,
+        "class_counts": {
+          "bicycle": 3,
+          "car": 2
+        },
+        "average_speed_kph": 9.569586989988446,
+        "occupancy_ratio": 0.0663924467532545,
+        "stopped_count": 0,
+        "queue_length_m": 0.0,
+        "queue_vehicle_count": 0
+      },
+      {
+        "lane_id": "southbound_1",
+        "active_tracks": 4,
+        "interval_count": 1,
+        "class_counts": {
+          "truck": 1,
+          "car": 2,
+          "bicycle": 1
+        },
+        "average_speed_kph": 12.210414419855384,
+        "occupancy_ratio": 0.09388963850449197,
+        "stopped_count": 0,
+        "queue_length_m": 0.0,
+        "queue_vehicle_count": 0
+      },
+      {
+        "lane_id": "eastbound_1",
+        "active_tracks": 8,
+        "interval_count": 0,
+        "class_counts": {
+          "truck": 4,
+          "car": 4
+        },
+        "average_speed_kph": 9.900019678031823,
+        "occupancy_ratio": 0.20271372709397012,
+        "stopped_count": 0,
+        "queue_length_m": 0.0,
+        "queue_vehicle_count": 0
+      },
+      {
+        "lane_id": "westbound_1",
+        "active_tracks": 7,
+        "interval_count": 0,
+        "class_counts": {
+          "bus": 1,
+          "truck": 1,
+          "car": 4,
+          "bicycle": 1
+        },
+        "average_speed_kph": 10.368326794289542,
+        "occupancy_ratio": 0.14511720191837832,
+        "stopped_count": 0,
+        "queue_length_m": 0.0,
+        "queue_vehicle_count": 0
+      }
+    ],
+    "active_tracks": 37,
+    "total_interval_count": 2,
+    "average_speed_kph": 9.843946244080396,
+    "max_queue_length_m": 0.0,
+    "processing_latency_ms": 2.4579719997745997,
+    "source_fps": 15.0,
+    "processing_fps": 142.07443975940666,
+    "metadata": {}
+  },
+  "hardware": {
+    "cpu_count_logical": 5,
+    "memory_total_gb": 5.930622100830078
+  }
+}

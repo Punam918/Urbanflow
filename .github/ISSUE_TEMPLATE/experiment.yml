@@ -1,0 +1,28 @@
+name: Experiment
+about: Propose a versioned perception, analytics, forecasting or control experiment
+body:
+  - type: input
+    id: question
+    attributes:
+      label: Research question
+    validations: { required: true }
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Hypothesis and expected trade-off
+    validations: { required: true }
+  - type: textarea
+    id: data
+    attributes:
+      label: Dataset, split and domain slices
+    validations: { required: true }
+  - type: textarea
+    id: metrics
+    attributes:
+      label: Primary metrics and acceptance thresholds
+    validations: { required: true }
+  - type: textarea
+    id: reproducibility
+    attributes:
+      label: Configuration, seed policy and artifact paths
+    validations: { required: true }

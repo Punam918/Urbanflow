@@ -1,0 +1,16 @@
+name: domain-slice-evaluation-v1
+slices:
+  - day_clear
+  - night_lit
+  - night_dark
+  - rain_day
+  - rain_night
+  - low_resolution
+  - camera_shake
+  - partial_occlusion
+required_metrics:
+  detection: [mAP50_95, precision, recall]
+  tracking: [HOTA, IDF1, MOTA]
+  operations: [count_MAE, speed_MAE_kph, queue_MAE_m, incident_precision, incident_recall]
+minimum_samples_per_slice: 200
+report_confidence_intervals: true

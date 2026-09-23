@@ -1,0 +1,7 @@
+apiVersion: v2
+name: urbanflow
+version: 0.1.0
+appVersion: "0.1.0"
+description: UrbanFlow AI API and traffic-analytics worker
+keywords: [computer-vision, traffic, fastapi]
+type: application

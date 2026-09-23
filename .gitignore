@@ -1,0 +1,89 @@
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+.DS_Store
+node_modules/
+web/dist/
+
+# Generated artifacts are ignored by default. Keep only the small, reviewed
+# portfolio evidence committed below; raw review images and future large runs
+# remain local/object-storage outputs.
+artifacts/*
+!artifacts/.gitkeep
+!artifacts/calibration.yaml
+!artifacts/deepstream/
+artifacts/deepstream/*
+!artifacts/deepstream/deepstream_app.txt
+!artifacts/models/
+artifacts/models/*
+!artifacts/models/queue_forecast.json
+!artifacts/models/queue_forecast.evaluation.json
+!artifacts/reports/
+artifacts/reports/*
+!artifacts/reports/benchmark_gate.txt
+!artifacts/reports/checksums.sha256
+!artifacts/reports/control_simulation.json
+!artifacts/reports/coverage.json
+!artifacts/reports/inference_benchmark.json
+!artifacts/reports/pipeline_benchmark.json
+!artifacts/reports/test_output.txt
+!artifacts/reports/validation_summary.json
+!artifacts/review/
+artifacts/review/*
+!artifacts/review/.gitkeep
+!artifacts/snapshots/
+artifacts/snapshots/*
+!artifacts/snapshots/demo-intersection-01.jpg
+!artifacts/urbanflow_demo.mp4
+
+data/demo/*
+!data/demo/.gitkeep
+
+# Model weights, engines, local databases, and arbitrary source videos should
+# stay outside Git. The reviewed demo video above is the only MP4 exception.
+*.pt
+*.pth
+*.onnx
+*.engine
+*.plan
+*.mp4
+*.avi
+*.mkv
+*.db
+*.sqlite
+!artifacts/urbanflow_demo.mp4
+
+mlruns/
+wandb/
+
+# Local environment variants (keep the checked-in template)
+.env.*
+!.env.example
+
+# Python build and packaging output
+build/
+*.egg-info/
+
+# Frontend build and tool caches
+web/.vite/
+web/coverage/
+web/.cache/
+*.tsbuildinfo
+
+# Local logs and runtime output
+*.log
+logs/
+
+# Additional model weight formats
+*.bin
+*.safetensors

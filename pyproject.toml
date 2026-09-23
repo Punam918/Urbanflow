@@ -1,0 +1,142 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "urbanflow-ai"
+version = "0.1.0"
+description = "Multi-camera traffic intelligence, operational analytics, forecasting, and adaptive signal-control research platform."
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+license = { text = "Apache-2.0" }
+authors = [{ name = "UrbanFlow AI contributors" }]
+keywords = ["computer-vision", "traffic", "tracking", "fastapi", "deepstream", "sumo"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "fastapi>=0.115,<1",
+  "httpx>=0.28,<1",
+  "numpy>=1.26,<3",
+  "opencv-python-headless>=4.10,<5",
+  "orjson>=3.10,<4",
+  "prometheus-client>=0.21,<1",
+  "psutil>=6.1,<8",
+  "pydantic>=2.10,<3",
+  "pydantic-settings>=2.7,<3",
+  "python-dotenv>=1.0,<2",
+  "python-multipart>=0.0.18,<1",
+  "PyYAML>=6.0,<7",
+  "sqlalchemy[asyncio]>=2.0,<3",
+  "typer>=0.15,<1",
+  "uvicorn[standard]>=0.34,<1",
+]
+
+[project.optional-dependencies]
+platform = [
+  "aiokafka>=0.12,<1",
+  "aiosqlite>=0.20,<1",
+  "asyncpg>=0.30,<1",
+]
+ml = [
+  "boxmot>=12,<20",
+  "ultralytics>=8.3,<9",
+]
+anpr = [
+  "pytesseract>=0.3.13,<1",
+]
+edge = [
+  "onnx>=1.17,<2",
+  "onnxruntime>=1.20,<2",
+]
+evaluation = [
+  "motmetrics>=1.4,<2",
+  "pandas>=2.2,<4",
+  "scipy>=1.14,<2",
+]
+mlops = [
+  "boto3>=1.35,<2",
+  "mlflow>=2.19,<4",
+  "opentelemetry-api>=1.29,<2",
+  "opentelemetry-exporter-otlp>=1.29,<2",
+  "opentelemetry-instrumentation-fastapi>=0.50b0,<1",
+  "opentelemetry-sdk>=1.29,<2",
+]
+sumo = [
+  "traci>=1.21,<2",
+]
+dev = [
+  "mypy>=1.14,<2",
+  "pytest>=8.3,<9",
+  "pytest-asyncio>=0.25,<2",
+  "pytest-cov>=6,<8",
+  "respx>=0.22,<1",
+  "ruff>=0.9,<1",
+  "types-PyYAML>=6.0,<7",
+]
+
+[project.scripts]
+urbanflow = "urbanflow.cli:app"
+
+[project.urls]
+Homepage = "https://github.com/your-user/urbanflow-ai"
+Documentation = "https://github.com/your-user/urbanflow-ai/tree/main/docs"
+Issues = "https://github.com/your-user/urbanflow-ai/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-ra --strict-markers --strict-config"
+asyncio_mode = "auto"
+testpaths = ["tests"]
+markers = [
+  "integration: tests that exercise multiple application layers",
+  "gpu: tests that require an NVIDIA GPU",
+  "slow: long-running benchmark or simulation tests",
+]
+
+[tool.coverage.run]
+branch = true
+source = ["urbanflow"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
+fail_under = 70
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+src = ["src", "tests", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "ASYNC", "SIM", "RUF"]
+ignore = ["B008"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**/*.py" = ["S101"]
+"scripts/**/*.py" = ["T201"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[tool.mypy]
+python_version = "3.11"
+packages = ["urbanflow"]
+check_untyped_defs = true
+disallow_untyped_defs = true
+ignore_missing_imports = true
+no_implicit_optional = true
+show_error_codes = true
+warn_redundant_casts = true
+warn_return_any = true
+warn_unused_ignores = true
+plugins = ["pydantic.mypy"]

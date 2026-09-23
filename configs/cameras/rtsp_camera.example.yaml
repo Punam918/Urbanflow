@@ -1,0 +1,108 @@
+id: real-camera-01
+name: Main Road Camera
+source_uri: ${RTSP_URI}
+latitude: 52.5208
+longitude: 13.4095
+fps_hint: 15.0
+loop: false
+
+detector:
+  backend: ultralytics
+  model: yolo11s.pt
+  confidence: 0.25
+  iou: 0.55
+  image_size: 640
+  device: cpu
+  classes: [0, 1, 2, 3, 5, 7]
+  class_names:
+    0: person
+    1: bicycle
+    2: car
+    3: motorcycle
+    5: bus
+    7: truck
+
+tracker:
+  backend: iou
+  iou_threshold: 0.20
+  max_age_frames: 20
+  min_hits: 2
+  device: cpu
+  half: false
+
+calibration:
+  homography:
+    - [0.05, 0.0, 0.0]
+    - [0.0, 0.05, 0.0]
+    - [0.0, 0.0, 1.0]
+  unit: meter
+  source: synthetic_ground_truth
+  reprojection_error_px: 0.0
+
+lanes:
+  - id: northbound_1
+    name: Northbound lane 1
+    polygon: [[535, 250], [630, 250], [630, 720], [535, 720]]
+    queue_zone: [[535, 430], [630, 430], [630, 720], [535, 720]]
+    stop_line: [[535, 430], [630, 430]]
+    direction_image: [0, -10]
+    saturation_flow_veh_per_s: 0.52
+    max_queue_gap_m: 11.0
+    default_vehicle_length_m: 5.0
+  - id: southbound_1
+    name: Southbound lane 1
+    polygon: [[650, 0], [745, 0], [745, 470], [650, 470]]
+    queue_zone: [[650, 0], [745, 0], [745, 290], [650, 290]]
+    stop_line: [[650, 290], [745, 290]]
+    direction_image: [0, 10]
+    saturation_flow_veh_per_s: 0.52
+    max_queue_gap_m: 11.0
+    default_vehicle_length_m: 5.0
+  - id: eastbound_1
+    name: Eastbound lane 1
+    polygon: [[0, 295], [900, 295], [900, 365], [0, 365]]
+    queue_zone: [[0, 295], [430, 295], [430, 365], [0, 365]]
+    stop_line: [[430, 295], [430, 365]]
+    direction_image: [10, 0]
+    saturation_flow_veh_per_s: 0.50
+    max_queue_gap_m: 11.0
+    default_vehicle_length_m: 5.0
+  - id: westbound_1
+    name: Westbound lane 1
+    polygon: [[380, 375], [1280, 375], [1280, 445], [380, 445]]
+    queue_zone: [[850, 375], [1280, 375], [1280, 445], [850, 445]]
+    stop_line: [[850, 375], [850, 445]]
+    direction_image: [-10, 0]
+    saturation_flow_veh_per_s: 0.50
+    max_queue_gap_m: 11.0
+    default_vehicle_length_m: 5.0
+
+conflict_zones:
+  - id: central_conflict_zone
+    polygon: [[500, 260], [780, 260], [780, 470], [500, 470]]
+
+signal:
+  intersection_id: demo-junction-01
+  decision_interval_s: 5.0
+  hysteresis_ratio: 1.15
+  phases:
+    - id: north_south_green
+      served_lanes: [northbound_1, southbound_1]
+      minimum_green_s: 8.0
+      maximum_green_s: 40.0
+      yellow_s: 3.0
+      all_red_s: 1.0
+    - id: east_west_green
+      served_lanes: [eastbound_1, westbound_1]
+      minimum_green_s: 8.0
+      maximum_green_s: 40.0
+      yellow_s: 3.0
+      all_red_s: 1.0
+
+privacy:
+  redact_people: true
+  redact_plates: true
+  store_raw_frames: false
+  raw_retention_hours: 0
+  derived_retention_days: 30
+  enforcement_mode: false

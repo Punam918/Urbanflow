@@ -1,0 +1,9 @@
+traffic_light_id: J0
+phase_index_by_id:
+  north_south_green: 0
+  east_west_green: 2
+lane_ids_by_camera_lane:
+  northbound_1: [south_in_0]
+  southbound_1: [north_in_0]
+  eastbound_1: [west_in_0]
+  westbound_1: [east_in_0]

@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ include "urbanflow.name" . }}-config
+  labels:
+    {{- include "urbanflow.labels" . | nindent 4 }}
+data:
+  URBANFLOW_EVENT_BUS: {{ .Values.config.eventBus | quote }}
+  URBANFLOW_KAFKA_BOOTSTRAP_SERVERS: {{ .Values.config.kafkaBootstrapServers | quote }}
+  URBANFLOW_CAMERA_CONFIG: {{ .Values.config.cameraConfig | quote }}
+  URBANFLOW_ARTIFACT_DIR: {{ .Values.config.artifactDir | quote }}

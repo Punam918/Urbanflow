@@ -1,0 +1,20 @@
+name: edge-inference-benchmark-v1
+warmup_frames: 100
+measured_frames: 1000
+batch_sizes: [1, 4, 8]
+stream_counts: [1, 2, 4, 8]
+precisions: [pytorch_fp32, onnx_fp32, tensorrt_fp16, tensorrt_int8]
+image_sizes: [640, 960]
+report:
+  - mean_latency_ms
+  - p50_latency_ms
+  - p95_latency_ms
+  - p99_latency_ms
+  - sustained_fps
+  - gpu_memory_mb
+  - cpu_percent
+  - dropped_frame_ratio
+  - power_watts
+int8:
+  calibration_images: data/calibration/int8
+  minimum_images: 500

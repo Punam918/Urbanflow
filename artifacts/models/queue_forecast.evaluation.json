@@ -1,0 +1,17 @@
+{
+  "model_path": "artifacts/models/queue_forecast.json",
+  "evaluation": {
+    "target": "queue_length_m",
+    "holdout_start_index": 2304,
+    "mae_by_horizon": {
+      "5": 3.635748804373909,
+      "10": 5.114545468329209,
+      "15": 6.08977310400497
+    },
+    "samples_by_horizon": {
+      "5": 561,
+      "10": 561,
+      "15": 561
+    }
+  }
+}

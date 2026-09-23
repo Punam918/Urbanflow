@@ -1,0 +1,19 @@
+[sensor0]
+enable=1
+type=Camera
+description=UrbanFlow traffic camera
+location=portfolio-demo
+coordinate=0;0;0
+
+[place0]
+enable=1
+type=intersection
+name=UrbanFlow demo intersection
+location=portfolio-demo
+coordinate=0;0;0
+
+[analytics0]
+enable=1
+description=UrbanFlow vehicle and vulnerable-road-user analytics
+source=DeepStream
+version=1.0

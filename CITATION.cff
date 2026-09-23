@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "UrbanFlow AI"
+message: "Please cite this software and the upstream models, datasets, and algorithms you use."
+type: software
+authors:
+  - family-names: "Your surname"
+    given-names: "Your name"
+version: 0.1.0
+date-released: 2026-08-04
+license: Apache-2.0
+repository-code: "https://github.com/your-user/urbanflow-ai"

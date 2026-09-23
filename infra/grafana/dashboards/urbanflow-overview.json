@@ -1,0 +1,18 @@
+{
+  "annotations": {"list": []},
+  "editable": true,
+  "panels": [
+    {"type": "stat", "title": "Processing FPS", "gridPos": {"h": 8, "w": 8, "x": 0, "y": 0}, "targets": [{"expr": "urbanflow_processing_fps", "legendFormat": "{{camera_id}}"}]},
+    {"type": "timeseries", "title": "p95 processing latency", "gridPos": {"h": 8, "w": 8, "x": 8, "y": 0}, "targets": [{"expr": "histogram_quantile(0.95, sum(rate(urbanflow_processing_latency_seconds_bucket[5m])) by (le, camera_id))", "legendFormat": "{{camera_id}}"}]},
+    {"type": "timeseries", "title": "Queue length", "gridPos": {"h": 8, "w": 8, "x": 16, "y": 0}, "targets": [{"expr": "urbanflow_queue_length_meters", "legendFormat": "{{camera_id}} / {{lane_id}}"}]},
+    {"type": "timeseries", "title": "Active tracks", "gridPos": {"h": 8, "w": 12, "x": 0, "y": 8}, "targets": [{"expr": "urbanflow_active_tracks", "legendFormat": "{{camera_id}}"}]},
+    {"type": "timeseries", "title": "Alerts", "gridPos": {"h": 8, "w": 12, "x": 12, "y": 8}, "targets": [{"expr": "sum(increase(urbanflow_alerts_total[5m])) by (camera_id, alert_type)", "legendFormat": "{{camera_id}} / {{alert_type}}"}]}
+  ],
+  "schemaVersion": 41,
+  "tags": ["urbanflow", "computer-vision"],
+  "templating": {"list": []},
+  "time": {"from": "now-30m", "to": "now"},
+  "title": "UrbanFlow AI Overview",
+  "uid": "urbanflow-overview",
+  "version": 1
+}

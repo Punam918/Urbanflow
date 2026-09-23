@@ -1,0 +1,7 @@
+UrbanFlow API service: {{ include "urbanflow.name" . }}-api:{{ .Values.api.service.port }}
+
+Create the required database secret before install:
+  kubectl create secret generic {{ .Values.config.databaseUrlSecret }} \
+    --from-literal={{ .Values.config.databaseUrlKey }}='postgresql+asyncpg://...'
+
+The chart does not install PostgreSQL, Redpanda, object storage or GPU operators. Those are platform dependencies and should be managed separately.

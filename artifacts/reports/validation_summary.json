@@ -1,0 +1,79 @@
+{
+  "validated_at": "2026-08-04",
+  "release": "0.1.0",
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.12.13-x86_64-with-glibc2.41",
+    "logical_cpu_count": 5,
+    "memory_gib": 5.930622100830078,
+    "gpu_validated": false
+  },
+  "tests": {
+    "passed": 38,
+    "failed": 0,
+    "combined_coverage_percent": 72.88600648540783,
+    "statement_coverage_percent": 76.25337736415491,
+    "branch_coverage_percent": 56.342182890855455,
+    "coverage_gate_percent": 70,
+    "gate_passed": true
+  },
+  "portable_pipeline": {
+    "frames": 300,
+    "throughput_fps": 147.09867717591052,
+    "mean_latency_ms": 1.7920544766487485,
+    "p95_latency_ms": 3.1750795998277686,
+    "p99_latency_ms": 12.663514640230423,
+    "rss_delta_mib": 18.23046875,
+    "profile": "synthetic_cpu_functional_gate"
+  },
+  "calibration": {
+    "reprojection_error_px": 15.093326409464453
+  },
+  "forecast_mae_m": {
+    "5_min": 3.635748804373909,
+    "10_min": 5.114545468329209,
+    "15_min": 6.08977310400497
+  },
+  "control_simulation": {
+    "seeds": 30,
+    "duration_s_per_run": 1800,
+    "fixed_total_delay_mean_vehicle_s": 253239.25166666706,
+    "max_pressure_total_delay_mean_vehicle_s": 259360.73500000182,
+    "relative_delay_change": 0.024172727146549656,
+    "fixed_throughput_mean": 848.793333333313,
+    "max_pressure_throughput_mean": 855.6466666666457
+  },
+  "demo_video": {
+    "duration_s": 8.0,
+    "width": 1280,
+    "height": 720,
+    "fps": 15,
+    "frames": 120,
+    "codec": "mpeg4"
+  },
+  "claim_boundary": [
+    "No real-camera accuracy metrics are claimed.",
+    "No DeepStream, TensorRT, GPU, Docker, Kubernetes, or SUMO runtime result is claimed.",
+    "Synthetic detector benchmark numbers are not neural-network inference results."
+  ],
+  "api_smoke_test": {
+    "live_http_200": true,
+    "ready_http_200": true,
+    "camera_count": 1,
+    "latest_metric_http_200_after_first_interval": true,
+    "prometheus_text_lines": 84,
+    "clean_shutdown": true
+  },
+  "packaging": {
+    "backend": "setuptools.build_meta",
+    "pep517_wheel_built": true,
+    "wheel_content_checked": true,
+    "wheel_cli_smoke_tested": true,
+    "fresh_dependency_resolution_validated": false,
+    "fresh_dependency_resolution_note": "Sandbox private registry did not expose public runtime packages.",
+    "wheel_filename": "urbanflow_ai-0.1.0-py3-none-any.whl",
+    "wheel_size_bytes": 90367,
+    "wheel_sha256": "041718f5311fc6740e295a321ce6c20c5a651418ac6419fdb01fc8374d160e00",
+    "wheel_file_count": 75
+  }
+}
